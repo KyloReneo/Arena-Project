@@ -1,0 +1,11 @@
+libbpf: prog 'arena_alloc_test': BPF program load failed: Invalid argument
+libbpf: prog 'arena_alloc_test': -- BEGIN PROG LOAD LOG --
+arena's user address must be set via map_extra or mmap()
+processed 0 insns (limit 1000000) max_states_per_insn 0 total_states 0 peak_states 0 mark_read 0
+-- END PROG LOAD LOG --
+libbpf: prog 'arena_alloc_test': failed to load: -22
+libbpf: failed to load object 'tests/arena_alloc.bpf.o'
+[FAIL] BPF load: Invalid argument (-22)
+[INFO] Opening BPF object...
+[PASS] BPF object opened
+[INFO] Loading BPF object into kernel...
