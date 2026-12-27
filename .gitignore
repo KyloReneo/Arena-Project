@@ -53,3 +53,20 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Build outputs
+tests/arena_smoke
+tests/arena_mmap
+tests/arena_loader
+tests/*.bpf.o
+
+# Generated files
+include/generated/
+
+# Experiment results
+results/*.csv
+results/*.json
+results/*.log
+
+# Backups
+*.bak
