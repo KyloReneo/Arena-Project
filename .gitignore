@@ -64,9 +64,9 @@ tests/*.bpf.o
 include/generated/
 
 # Experiment results
-results/*.csv
-results/*.json
-results/*.log
+scripts/results/*.csv
+scripts/results/*.json
+scripts/results/*.log
 
 # Backups
 *.bak
